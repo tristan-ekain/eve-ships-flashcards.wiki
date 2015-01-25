@@ -10,25 +10,34 @@ If you have downloaded a card deck package that you want to import a local Anki 
 
 * Open Anki.
 * Open an existing profile into which you want to import the cards, or create a new one. It is recommended to have a different profile for each distinct topic you want to learn.
-* Select _File -> Import..._, then select the card deck package you want to import. Alternatively you can just double-click the card deck package file in your file browser.
-* 
+* Select _File -> Import..._, then select the card deck package you want to import.  
+Alternatively you can just double-click the card deck package file in your file browser.
 
 # Updating a Card Deck
 
-
-
-
-# Updating an Existing Card Deck
-
 When a new version of a card deck is released (with corrections to existing cards, or with new cards), it is possible to import this into an already existing local card deck. This will keep all learning related data in Anki intact, so Anki still knows which cards you have already learned and when it is time to relearn each card.
 
-# The Easy Way
+In most cases, when only new cards have been added or the contents of existing cards were changes, the steps for an update are exactly the same as the steps for the initial import; so you can just follow the instructions for that. After the update, Anki displays the import results, which should read something like this:
 
-If the new version just contains additional cards or changes to the fields of existing cards, then updating is very easy:
+    Updated 0 of 297 existing notes.
+    3 cards imported.
 
-* Open Anki.
-* Select the profile in which you have your existing ship cards.
-* Import the updated card deck:  
+The numbers will most probably be different; as long as not both numbers are 0, the import has succeeded.
 
-In Anki, select _File -> Import..._, then select the file to import. Alternatively, just double-click the updated card deck in your file browser.  
-After the import has finished, Anki will show a popup saying how many cards have been imported.
+In case the internal structure of the cards was changed (like fields were added or removed, or their order changed), the update requires more work. Check the section about that for details.
+
+# Updating with Structural Changes
+
+If the updated card deck contains structural changes (fields added or removed, or their order changed), updating is not as easy as just importing the new card deck package. When attempting that, Anki will display a message like this:
+
+    Updated 0 of 296 existing notes.
+    Some updates were ignored because note type has changed:
+    ...
+    ...
+    ...
+
+In these cases, some manual changes have to be made before the update can happen. If this is necessary, the release notes for the respective card deck version will mention what to do.
+
+## Updating When Fields Have Been Added
+
+TODO
