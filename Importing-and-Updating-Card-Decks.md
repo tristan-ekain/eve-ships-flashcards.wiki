@@ -29,12 +29,6 @@ If the new version just contains additional cards or changes to the fields of ex
 * Open Anki.
 * Select the profile in which you have your existing ship cards.
 * Import the updated card deck:  
-In Anki, select _File -> Import..._, then select the file to import. Alternatively, just double-click the updated card deck in your file browser.
 
-After the import, Anki show a dialog informing you about the import results. Ideally, it should look something like this:
-
-TODO add picture that shows that cards have been added and modified.
-
-If the message says that no cards have been added and no cards have been modified, or even shows an error message, then something went wrong. If you cannot figure out what the problem is, you can contact the project maintainers.
-
-# The Hard Way
+In Anki, select _File -> Import..._, then select the file to import. Alternatively, just double-click the updated card deck in your file browser.  
+After the import has finished, Anki will show a popup saying how many cards have been imported.
