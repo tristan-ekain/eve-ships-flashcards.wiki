@@ -15,6 +15,21 @@ Alternatively you can just double-click the card deck package file in your file 
 
 ## Updating a Card Deck
 
+### Backup First!
+
+Before attempting to upgrade your card deck, do a backup. It's easy, so do it now!
+
+* Open your profile in Anki
+* Select _File -> Export..._
+* Select "Anki Deck Package" in _Export Format_.
+* Select "All Decks" in _Include_.
+* Check all checkboxes.
+* Click _Export..._, and save the file.
+
+You now have a backup that you can import into a clean profile in case things go wrong.
+
+### Normal (Simple) Updates
+
 When a new version of a card deck is released (with corrections to existing cards, or with new cards), it is possible to import this into an already existing local card deck. This will keep all learning related data in Anki intact, so Anki still knows which cards you have already learned and when it is time to relearn each card.
 
 In most cases, when only new cards have been added or the contents of existing cards were changes, the steps for an update are exactly the same as the steps for the initial import; so you can just follow the instructions for that. After the update, Anki displays the import results, which should read something like this:
