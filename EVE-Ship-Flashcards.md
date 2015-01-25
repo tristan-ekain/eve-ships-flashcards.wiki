@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 EVE Online has more than 300 different ship types. Learning the names and basic information about most of them is thus no small achievement. To make this easier, learning tools like flashcards can be used. Flashcards have helped many people in school and university, for things like vocabulary or math equations, and is equally suitable for learning EVE's ships.
 
@@ -11,12 +11,12 @@ This project contains scripts for the various steps involved in creating a set o
 In addition to that, pre-built flash card desks and some additional files are provided for download, so as a end user you don't have to built everything yourself.
 
 
-# Pre-built Card Decks and other Files
+## Pre-built Card Decks and other Files
 
 TODO write a page that links pre-built card decks and the Google spreadsheet with the ship info.
 
 
-# Using the Tools
+## Using the Tools
 
 TODO write a page that explains how to use the scripts.
 
