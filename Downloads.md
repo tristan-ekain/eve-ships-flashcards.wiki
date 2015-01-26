@@ -1,6 +1,6 @@
 ## Ready-Made Card Decks for Anki
 
-Card deck packages are files you can import into the flashcard software Anki.
+Card deck packages are files you can import into the flashcard software [Anki][anki].
 
 * Current version: Ships-1.0.1-Proteus
 * [Older Card Deck Releases](Older-Card-Deck-Releases)
