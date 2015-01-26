@@ -6,8 +6,8 @@ Learning with flash cards can be done either with traditional paper cards or wit
 
 The following two pictures give you an impression of how the cards look like. The first one shows the front side (the "question"); the second one shows the back side (the "answer").
 
-<img src="wiki/images/Anki-Ship-Example-Frontside.png" alt="The front side of a ship card in Anki" width="400px"/>
-<img src="wiki/images/Anki-Ship-Example-Backside.png" alt="The back side of a ship card in Anki" width="400px"/>
+<img src="wiki/images/Anki-Ship-Example-Frontside.png" alt="The front side of a ship card in Anki" width="300px"/>
+<img src="wiki/images/Anki-Ship-Example-Backside.png" alt="The back side of a ship card in Anki" width="300px"/>
 
 ## Ready-Made Card Decks
 
