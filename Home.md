@@ -21,7 +21,7 @@ How to use the scripts to create a card deck yourself is described on a dedicate
 
 ## Project Repository
 
-You can find the project's repository here: [https://github.com/tristan-ekain/eve-ship-flashcards](https://github.com/tristan-ekain/eve-ship-flashcards).
+You can find the project's repository here: [https://github.com/tristan-ekain/eve-ships-flashcards](https://github.com/tristan-ekain/eve-ships-flashcards).
 
 
 ## Legal Notes
