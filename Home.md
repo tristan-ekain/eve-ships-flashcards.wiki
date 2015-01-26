@@ -17,6 +17,9 @@ How to use the scripts to create a card deck yourself is described on a dedicate
 ## Legal Notes
 
 This project is released under the Apache 2.0 license (see [LICENSE](LICENSE)).  
+
+The files made available on the [Downloads](Downloads) page are licensed separately. Please check that page for details.
+
 All EVE Online related materials are property of CCP hf.
 
 
