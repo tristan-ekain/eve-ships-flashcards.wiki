@@ -1,1 +1,25 @@
-Welcome to the eve-ship-flashcards wiki!
+## Introduction
+
+EVE Online has more than 300 different ship types. Learning the names and basic information about most of them is thus no small achievement. To make this easier, learning tools like flashcards can be used. Flashcards have helped many people in school and university, for things like vocabulary or math equations, and should prove equally useful for learning EVE's ships.
+
+Learning with flash cards can be done either with traditional paper cards or with a software application. The target of this project is such a software called [Anki][anki]; however, contributions to support other applications are welcome.
+
+## Ready-Made Card Decks
+
+If you just want to download a ready-made card deck, so you can get started learning quickly, go to the [Downlods](Downloads) page and grab the most recent version. Installation instructions are provided there as well.
+
+
+## Creating Card Decks Yourself
+
+How to use the scripts to create a card deck yourself is described on a dedicated [page](Building-a-Card-Deck).
+
+
+## Legal Notes
+
+This project is released under the Apache 2.0 license (see [LICENSE](LICENSE)).  
+All EVE Online related materials are property of CCP hf.
+
+
+[anki]: http://ankisrs.net/
+[ccp-sde]: https://developers.eveonline.com/resource/static-data-export "CCP's Static Data Export"
+[ccp-iec]: https://developers.eveonline.com/resource/image-export-collection "CCP's Image Export Collection"
