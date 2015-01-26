@@ -6,7 +6,7 @@ Learning with flash cards can be done either with traditional paper cards or wit
 
 ## Ready-Made Card Decks
 
-If you just want to download a ready-made card deck, so you can get started learning quickly, go to the [Downlods](Downloads) page and grab the most recent version. Installation instructions are provided there as well.
+If you just want to download a ready-made card deck, so you can get started learning quickly, go to the [Downloads](Downloads) page and grab the most recent version. Installation instructions are provided there as well.
 
 
 ## Creating Card Decks Yourself
