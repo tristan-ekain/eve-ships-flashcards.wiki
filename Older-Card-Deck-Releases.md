@@ -2,4 +2,4 @@ These are outdated versions of the card deck package; in most cases you want to 
 
 Release notes for all versions can be found on the [Release Notes](Release-Notes) page.
 
-* [Ships-1.0.0-Proteus](https://drive.google.com/file/d/0B5dWIv8hLh30Y1RmVlRKbEdIczA/view?usp=sharing)
+* [Ships-1.0.0-Proteus](https://drive.google.com/uc?export=download&id=0B5dWIv8hLh30Y1RmVlRKbEdIczA)
