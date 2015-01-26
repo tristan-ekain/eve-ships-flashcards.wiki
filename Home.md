@@ -4,7 +4,7 @@ EVE Online has more than 300 different ship types. Learning the names and basic 
 
 Learning with flash cards can be done either with traditional paper cards or with a software application. The target of this project is such a software called [Anki][anki]; however, contributions to support other applications are welcome.
 
-The following two pictures give you an impression of how the cards look like. The first one shows the front side (the "question"); the second one shows the back side (the "answer").
+The following two pictures give an impression of how the cards look like. The first one shows the front side (the "question"); the second one shows the back side (the "answer").
 
 <img src="wiki/images/Anki-Ship-Example-Frontside.png" alt="The front side of a ship card in Anki" width="300px"/>
 <img src="wiki/images/Anki-Ship-Example-Backside.png" alt="The back side of a ship card in Anki" width="300px"/>
