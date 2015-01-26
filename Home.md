@@ -19,6 +19,11 @@ If you just want to download a ready-made card deck, so you can get started lear
 How to use the scripts to create a card deck yourself is described on a dedicated [page](Building-a-Card-Deck).
 
 
+## Project Repository
+
+You can find the project's repository here: [https://github.com/tristan-ekain/eve-ship-flashcards](https://github.com/tristan-ekain/eve-ship-flashcards).
+
+
 ## Legal Notes
 
 This project is released under the Apache 2.0 license (see [LICENSE](LICENSE)).  
