@@ -10,6 +10,11 @@ Installation instructions can be found here: [Importing and Updating Card Decks]
 If you are already using an older version, and want to update to the current one, please check the [release notes](Release-Notes) page. It contains update instructions for each version.
 
 
+# All Ships as Google Spreadsheet
+
+[This document](https://docs.google.com/spreadsheets/d/1gWDmXn_ctGj1pSH8zorMwrtxoiNk8FXjHDrhVnBSSw4/edit?usp=sharing) contains all ships from the SDE dump (including some unreleased ones), together with some additional information. From this data the ready-made card decks are built.
+
+
 ## License
 
 Please see [this section](Home#legal-notes) for licensing details.
