@@ -14,6 +14,12 @@ If a new version of a card deck package contains other (usually additional) fiel
 
 Before you make any modifications, please create a backup first. You might lose data irrevocably otherwise. See [Backup Your Profile](Backup-Your-Profile) for instructions.
 
+
+## Consequences
+
+Modifying a note type updates the timestamp of all affected cards. This can cause issues for later imports, and should only be done when the release notes of an updated card deck say so. Please see [Updating Timestamps in a Card Deck](Updating-Timestamps-in-a-Card-Deck) for details.
+
+
 ## How to Modify the Note Type
 
 To modify a note type, select _Tools -> Manage Note Types..._. Then select the note type you want to change (in this case it's called "Ship") and click _Fields..._. This opens a dialog in which you can make changes.
@@ -35,8 +41,3 @@ Select the field you want to move to another position, click _Reposition_, enter
 ### Deleting a Field
 
 Deleting a field immediately removes it from all cards. **This is not undoable, so please create a backup first**.
-
-
-## After Modifying the Note Type
-
-Modifying a note type updates the timestamp of all affected cards. This can cause issues for later imports, and should only be done when the release notes of an updated card deck say so. Please see [Updating Timestamps in a Card Deck](Updating-Timestamps-in-a-Card-Deck) for details.
