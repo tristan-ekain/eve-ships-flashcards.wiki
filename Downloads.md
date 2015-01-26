@@ -12,7 +12,7 @@ If you are already using an older version, and want to update to the current one
 
 ## License
 
-Please see [this section](/#legal-notes) for licensing details.
+Please see [this section](Home#legal-notes) for licensing details.
 
 
 [anki]: http://ankisrs.net/
