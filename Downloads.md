@@ -2,7 +2,7 @@
 
 Card deck packages are files you can import into the flashcard software [Anki][anki].
 
-* Current version: [Ships-1.0.1-Proteus](* [Ships-1.0.0-Proteus](https://drive.google.com/uc?export=download&id=0B5dWIv8hLh30aGk5REh5S0o2aVk)
+* Current version: [Ships-1.0.1-Proteus](https://drive.google.com/uc?export=download&id=0B5dWIv8hLh30aGk5REh5S0o2aVk)
 * [Older Card Deck Releases](Older-Card-Deck-Releases)
 
 Installation instructions can be found here: 
