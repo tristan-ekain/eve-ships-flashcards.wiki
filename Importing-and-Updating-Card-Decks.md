@@ -9,7 +9,7 @@ You can import cards from a card deck package into a local Anki profile, and you
 If you have downloaded a card deck package that you want to import into a local Anki profile, then follow these steps:
 
 * Open Anki.
-* Open an existing profile into which you want to import the cards, or create a new one. It is recommended to have a different profile for each distinct topic you want to learn.
+* Open an existing profile into which you want to import the cards, or create a new one.
 * Select _File -> Import..._, then select the card deck package you want to import.  
 Alternatively you can just double-click the card deck package file in your file browser.
 
