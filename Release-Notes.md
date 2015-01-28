@@ -16,7 +16,7 @@ Updated 43 of 296 existing notes.
 
 If this is not the case, the most probable reason is that the cards in your local profile have been modified. In this case, the following steps apply:
 
-* With the new card deck package file, following these steps: [Updating Timestamps in a Card Deck](Updating-Timestamps-in-a-Card-Deck).
+* With the new card deck package file (_Ships 1.0.2-Proteus_.apkg), follow these instructions: [Updating Timestamps in a Card Deck](Updating-Timestamps-in-a-Card-Deck).
 * With the card deck package file you have just created, follow the instructions for a normal update.
 
 ## 1.0.1-Proteus
