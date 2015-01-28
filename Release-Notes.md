@@ -6,6 +6,8 @@ For 43 ships the "meta group" field was incorrect.
 
 ### Upgrade Instructions
 
+Updating to this version is possible from version 1.0.1-Proteus.
+
 The update instructions in section [Normal (Simple) Updates](Importing-and-Updating-Card-Decks#normal-simple-updates) apply.
 
 After importing the new card deck, Anki should show the following message:
