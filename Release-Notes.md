@@ -2,7 +2,7 @@
 
 ### Fixed Errors
 
-For some ships the "meta group" field was incorrect.
+For 43 ships the "meta group" field was incorrect.
 
 # Upgrade Instructions
 
