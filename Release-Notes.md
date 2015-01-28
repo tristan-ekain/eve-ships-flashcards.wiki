@@ -4,7 +4,7 @@
 
 For 43 ships the "meta group" field was incorrect.
 
-# Upgrade Instructions
+### Upgrade Instructions
 
 The update instructions in section [Normal (Simple) Updates](Importing-and-Updating-Card-Decks#normal-simple-updates) apply.
 
