@@ -1,3 +1,24 @@
+## 1.0.2-Proteus
+
+### Fixed Errors
+
+For some ships the "meta group" field was incorrect.
+
+# Upgrade Instructions
+
+The update instructions in section [Normal (Simple) Updates](Importing-and-Updating-Card-Decks#normal-simple-updates) apply.
+
+After importing the new card deck, Anki should show the following message:
+<pre>
+Updated 43 of 296 existing notes.
+0 cards imported.
+</pre>
+
+If this is not the case, the most probable reason is that the cards in your local profile have been modified. In this case, the following steps apply:
+
+* With the new card deck package file, following these steps: [Updating Timestamps in a Card Deck](Updating-Timestamps-in-a-Card-Deck).
+* With the card deck package file you have just created, follow the instructions for a normal update.
+
 ## 1.0.1-Proteus
 
 ### Fixed errors
